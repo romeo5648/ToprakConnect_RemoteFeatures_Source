@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>ToprakConnect</RootNamespace>
+    <AssemblyName>ToprakConnect</AssemblyName>
+    <ApplicationTitle>Toprak Connect</ApplicationTitle>
+    <ApplicationVersion>1.0.0</ApplicationVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Server\**\*.cs" />
+    <Resource Include="Assets\*.png" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: top-connect-session-broker
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Server/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
